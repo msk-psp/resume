@@ -2,7 +2,15 @@
 
 LaTeX sources for my resume / CV. Korean and English versions are built from shared experience and project fragments.
 
-## Two-page English application resume
+## Two-page English application resumes
+
+### Google Cloud — Forward Deployed Engineer, Generative AI (English, Korean)
+
+[Download PDF](output/pdf/minsoo-kim-google-fde-resume.pdf) · [Edit LaTeX source](output/pdf/minsoo-kim-google-fde-resume.tex) · [Application Guide & Cover Letter](output/pdf/minsoo-kim-google-fde-application-guide.md)
+
+A two-page resume prepared for the Google Cloud Forward Deployed Engineer (Generative AI) role in Seoul, highlighting Python, GCP/AWS/Kubernetes infrastructure, RAG/vector search (pgvector, FAISS, LangChain, LangGraph, Neo4j, PostgreSQL), and production AI/MLOps platform delivery.
+
+### Apple — Senior Data Engineer & Scientist
 
 [Download PDF](output/pdf/minsoo-kim-apple-resume.pdf) · [Edit LaTeX source](output/pdf/minsoo-kim-apple-resume.tex)
 

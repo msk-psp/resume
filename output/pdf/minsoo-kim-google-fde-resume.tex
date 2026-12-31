@@ -1,0 +1,110 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[margin=16mm,top=14mm,bottom=15mm]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent,
+  pdftitle={Minsoo Kim - Forward Deployed Engineer, Generative AI},pdfauthor={Minsoo Kim}]{hyperref}
+\definecolor{accent}{HTML}{193D50}
+\definecolor{muted}{HTML}{52616B}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\setlist[itemize]{leftmargin=12pt,itemsep=2.5pt,topsep=3.5pt,parsep=0pt,partopsep=0pt}
+\titleformat{\section}{\fontsize{11}{13.5}\selectfont\bfseries\color{accent}}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{8.5pt}{5pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\fontsize{8}{10}\selectfont\color{muted}Minsoo Kim | AI Platform \& Data Engineer}
+\fancyfoot[R]{\fontsize{8}{10}\selectfont\color{muted}\thepage\ / 2}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\employer}[3]{\vspace{4.5pt}\textbf{\color{accent}#1}\hfill{\small\color{muted}#2}\\\textbf{#3}\par}
+\newcommand{\position}[2]{\vspace{5pt}\textbf{#1}\hfill{\small\color{muted}#2}\par}
+
+\begin{document}
+\fontsize{10}{12.5}\selectfont
+{\fontsize{25}{30}\selectfont\bfseries\color{accent}Minsoo Kim}\par
+\vspace{2pt}
+{\fontsize{11.5}{14}\selectfont AI Platform \& Data Engineer \enspace|\enspace Production AI Systems, RAG/Vector Pipelines \& Cloud Infrastructure}\par
+\vspace{4pt}
+{\small Seoul, South Korea \enspace|\enspace +82 10-7714-9201 \enspace|\enspace
+\href{mailto:vibrio0102@gmail.com}{vibrio0102@gmail.com}}\par
+\vspace{2pt}
+{\small\href{https://www.linkedin.com/in/minsoo-kim-167405131}{linkedin.com/in/minsoo-kim-167405131}
+\enspace|\enspace\href{https://github.com/msk-psp}{github.com/msk-psp}}\par
+
+\section{SUMMARY}
+Hands-on AI platform, data, and software engineer with 7+ years of experience building production systems in Python across cloud (GCP, AWS) and on-premises environments. Experienced in technical discovery, translating fragmented research and enterprise workflows into production pipelines, vector search/RAG architectures (pgvector, FAISS, LangChain, LangGraph, Neo4j, PostgreSQL), and full-stack AI applications. Proven track record shipping end-to-end systems from prototype to production in close collaboration with researchers, domain experts, and engineering teams.
+
+\section{TECHNICAL SKILLS}
+\textbf{Languages \& Backend:} Python, SQL, Swift, JavaScript, Shell \enspace|\enspace Flask, FastAPI, PySpark, Next.js, Docker\\
+\textbf{GenAI, RAG \& Vector Search:} LangChain, LangGraph, OpenAI Embeddings, Facebook SSCD, RAG (Neo4j Cypher \& PostgreSQL query tools), pgvector (HNSW, IVFFlat), FAISS\\
+\textbf{Cloud \& Infrastructure:} Google Cloud (Cloud Run, Firestore, Cloud Storage), AWS (EMR, Lambda, Batch, Step Functions, EC2, S3, RDS, IAM), Kubernetes (kubeadm), Pulumi, Dex/OIDC\\
+\textbf{Data, MLOps \& Observability:} Airflow, dbt, Apache Iceberg, SeaweedFS, DuckDB, PostgreSQL, Neo4j, ClickHouse, Ray/KubeRay, MLflow, DataHub, Prometheus, Grafana, Loki, Vector
+
+\section{PROFESSIONAL EXPERIENCE}
+\employer{HUINNO}{Dec 2025 -- Present}{Data Engineer (MLOps Platform) \textnormal{\small\color{muted}--- Seoul}}
+\begin{itemize}
+\item \textbf{Technical Discovery \& Greenfield Platform Delivery:} Learned a new medical domain and led researcher discovery interviews to identify fragmented datasets, unversioned scripts, and manual SSH transfers; defined shared-platform requirements and ownership boundaries (researchers own domain ETL; platform owns execution, lineage, validation, and retries).
+\item \textbf{Data Readiness \& Lakehouse Pipelines:} Built Airflow and dbt Bronze/Silver/Gold pipelines (shared framework, research-data workflows, MIMIC-IV ingestion, operational ETL) over SeaweedFS S3 and Apache Iceberg REST Catalog with PostgreSQL + pg\_duckdb SQL access, DataHub lineage, and missing-data recovery/integrity checks.
+\item \textbf{Experiment Reproducibility \& Training Platform:} Built manifest freeze/restore tools, deployed MLflow tracking and model registry (SeaweedFS artifact storage), and stood up a shared KubeRay distributed training environment to connect data versions, code commits, and runtime environments (end-to-end research-code integration and validation in progress).
+\item \textbf{Infrastructure \& Access Control:} Sole owner of constructing a 10-node bare-metal Kubernetes cluster codified in 12 Pulumi stacks; connected Dex/OIDC identity to Kubernetes RBAC, isolated per-environment services and buckets, integrated Prometheus/Grafana monitoring, and tuned NUMA/memory/disk configurations for production workloads.
+\end{itemize}
+
+\employer{Cellkey}{Jul 2025 -- Dec 2025}{Manager, Data Engineer \textnormal{\small\color{muted}--- Seoul}}
+\begin{itemize}
+\item Designed and deployed a data-cleaning pipeline on Apache Airflow 3.x.
+\item Maintained and tuned scalable cloud data workflows across AWS Lambda, AWS Batch, and Step Functions.
+\end{itemize}
+
+\employer{Netmelon}{Mar 2025 -- Jun 2025}{Back-End Engineer (Freelance)}
+\begin{itemize}
+\item Containerized a Python Flask API service with Docker and deployed production workloads on \textbf{Google Cloud Run}; operated \textbf{Firebase Firestore} and \textbf{Cloud Storage} and implemented resource-ownership verification.
+\item Wrote unit test suites for \textbf{LLM-driven API routes, services, and functions}; built Android/iOS In-App Purchase subscription APIs (renewals, cancellations) and refactored legacy code.
+\end{itemize}
+
+\newpage
+{\fontsize{11.5}{14}\selectfont\bfseries\color{accent}PROFESSIONAL EXPERIENCE (CONTINUED)}\par
+\vspace{2.5pt}\hrule\vspace{4pt}
+\textbf{\color{accent}Eazel Inc.}\hfill{\small\color{muted}Jan 2019 -- Sep 2024 --- Seoul}\par
+
+\position{Team Lead, AI Labs}{Jun 2022 -- Sep 2024}
+\begin{itemize}
+\item \textbf{LLM Agent \& RAG Prototyping:} Built a \textbf{LangChain} and Streamlit chatbot prototype and led implementation of structured and graph query tools for \textbf{Neo4j (Cypher)} and \textbf{PostgreSQL}; developed an LLM-powered extraction layer using LangChain prompts to structure unstructured auction web data.
+\item \textbf{Vector Search \& Deduplication Optimization:} Re-architected an image/text deduplication pipeline using \textbf{OpenAI Ada} text embeddings and \textbf{Facebook SSCD} image embeddings, migrating from external FAISS-CPU indexing into in-database \textbf{PostgreSQL pgvector (IVFFlat \& HNSW)}, eliminating transfer/type-conversion overhead and cutting pipeline overhead by over 50\%.
+\item \textbf{Integrated Production Data Platform:} Owned architecture, deployment, and operations of an art-market analytics platform integrating artist, artwork, auction, and institution data with AWS EMR (PySpark), Airflow on EC2/Docker (cutting infrastructure cost by 90\%+ vs.\ MWAA and reducing manual ops time by 95\%+), and approximately 50 warehouse/SSoT tables across an S3 data lake and Aurora PostgreSQL --- contributing directly to \textbf{Series B fundraising}.
+\item \textbf{Co-Building Tools \& Real-Time Control:} Built a Flask + WebSocket central management server controlling 50+ concurrent data collectors and a full-stack BI/labeling dashboard (Flask, Next.js, Sigma.js, Carbon Design System) enabling non-technical domain experts to explore ML graph outputs and curate training labels; managed AWS infrastructure (EC2, IAM, S3, Route53, RDS, EMR) and GitHub Actions CI/CD.
+\end{itemize}
+
+\position{MLOps Engineer}{Oct 2021 -- Jun 2022}
+\begin{itemize}
+\item Built reproducible end-to-end NLP and graph analytics workflows using Hugging Face, K-Means/PCA clustering, and \textbf{DVC} dataset/artifact versioning linked to Git commits in close collaboration with an ML research engineer (Node2Vec, GAT).
+\item Built a Flask/Next.js/Cytoscape.js social-network analysis dashboard and ported a Python data collector to Swift/iOS (contributing bug fixes upstream), surfacing quantitative insights that supported \textbf{Series A fundraising}.
+\end{itemize}
+
+\position{iOS Developer}{Jan 2019 -- Oct 2021}
+\begin{itemize}
+\item Led API client design and backend integration for mobile app performance and scalability; introduced ReactorKit reactive architecture and GitHub Actions CI/CD.
+\end{itemize}
+
+\employer{Finple Inc.}{Jan 2018 -- Nov 2018}{Software Engineer, DevOps \textnormal{\small\color{muted}--- Seoul}}
+\begin{itemize}
+\item Maintained hybrid iOS/Android applications and developed a Node.js data collection scraper.
+\end{itemize}
+
+\section{EDUCATION}
+\textbf{Korea Polytechnic University}\hfill{\small\color{muted}Mar 2010 -- Feb 2018 --- Siheung, South Korea}\\
+B.S., Computer Engineering \enspace (GPA: 3.4 / 4.5 \enspace|\enspace Major GPA: 3.73 / 4.5)\\
+{\small\color{muted}Relevant Coursework: Data Structures, Algorithms, Operating Systems, Computer Architecture, Cloud Computing}
+
+\section{CERTIFICATIONS, LANGUAGES \& OTHER}
+\textbf{ML Coursework (Coursera / DeepLearning.AI):} Neural Networks \& Deep Learning, Improving Deep Neural Networks, Structuring ML Projects, Convolutional Neural Networks \hfill{\small\color{muted}Sep 2022 -- Feb 2023}\\
+\textbf{Certification:} Engineer Information Processing (HRD Korea) \hfill{\small\color{muted}Nov 2017}\\
+\textbf{Hackathon:} Let us go iOS Hackathon --- built an OpenAI API structured-output layer for recipe generation \hfill{\small\color{muted}Jun 2024}\\
+\textbf{Languages:} Korean (Native) \enspace|\enspace English (OPIc Advanced Low) \enspace|\enspace Japanese (Conversational)
+
+\end{document}
